@@ -1,0 +1,423 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>LifeLink - Ambulances</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#e5eeff",
+                      "on-tertiary-fixed": "#171c1f",
+                      "secondary": "#006a61",
+                      "on-primary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "on-background": "#0b1c30",
+                      "primary-fixed": "#dae2fd",
+                      "tertiary-container": "#171c1f",
+                      "on-primary-fixed": "#131b2e",
+                      "outline": "#76777d",
+                      "inverse-on-surface": "#eaf1ff",
+                      "on-tertiary-container": "#808488",
+                      "secondary-container": "#86f2e4",
+                      "on-primary-fixed-variant": "#3f465c",
+                      "surface-variant": "#d3e4fe",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-high": "#dce9ff",
+                      "tertiary-fixed-dim": "#c3c7cb",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed": "#89f5e7",
+                      "primary-fixed-dim": "#bec6e0",
+                      "surface-tint": "#565e74",
+                      "inverse-surface": "#213145",
+                      "inverse-primary": "#bec6e0",
+                      "on-surface": "#0b1c30",
+                      "on-primary-container": "#7c839b",
+                      "on-surface-variant": "#45464d",
+                      "surface-dim": "#cbdbf5",
+                      "on-secondary-fixed": "#00201d",
+                      "on-error": "#ffffff",
+                      "surface-container-highest": "#d3e4fe",
+                      "on-tertiary-fixed-variant": "#43474b",
+                      "tertiary": "#000000",
+                      "primary": "#000000",
+                      "on-secondary-fixed-variant": "#005049",
+                      "tertiary-fixed": "#dfe3e7",
+                      "error": "#ba1a1a",
+                      "primary-container": "#131b2e",
+                      "surface-container-low": "#eff4ff",
+                      "on-tertiary": "#ffffff",
+                      "outline-variant": "#c6c6cd",
+                      "surface": "#f8f9ff",
+                      "on-secondary-container": "#006f66",
+                      "error-container": "#ffdad6",
+                      "surface-bright": "#f8f9ff",
+                      "background": "#f8f9ff",
+                      "secondary-fixed-dim": "#6bd8cb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "xl": "48px",
+                      "container-max": "1440px",
+                      "base": "4px",
+                      "md": "24px",
+                      "lg": "32px",
+                      "xs": "8px",
+                      "sm": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "headline-sm": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "mono-md": [
+                              "JetBrains Mono"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "mono-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .pulse-critical {
+            animation: pulse-critical 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-critical {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex">
+<!-- SideNavBar -->
+<nav class="h-screen w-72 flex-col fixed left-0 top-0 bg-surface-container dark:bg-inverse-surface shadow-sm z-50 flex flex-col p-4 border-r border-outline-variant dark:border-outline">
+<div class="mb-8 px-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm font-bold">
+                L
+            </div>
+<div>
+<h1 class="font-headline-md text-headline-md font-bold text-on-surface dark:text-inverse-on-surface leading-tight">LifeLink</h1>
+<p class="font-label-md text-label-md text-on-surface-variant">Clinical Command</p>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto space-y-1 pr-2">
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-on-tertiary-container hover:bg-surface-container-highest dark:hover:bg-on-tertiary-fixed-variant rounded-lg px-4 py-3 transition-colors hover:bg-surface-container-high dark:hover:bg-on-tertiary-fixed-variant active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-md text-body-md">Command Center</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-on-tertiary-container hover:bg-surface-container-highest dark:hover:bg-on-tertiary-fixed-variant rounded-lg px-4 py-3 transition-colors hover:bg-surface-container-high dark:hover:bg-on-tertiary-fixed-variant active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined">emergency</span>
+<span class="font-body-md text-body-md">Live Requests</span>
+</a>
+<a class="flex items-center gap-3 bg-secondary-container dark:bg-on-secondary-fixed-variant text-on-secondary-container dark:text-secondary-fixed-dim rounded-lg px-4 py-3 font-semibold hover:bg-surface-container-highest dark:hover:bg-on-tertiary-fixed-variant active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">ambulance</span>
+<span class="font-body-md text-body-md">Ambulances</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-on-tertiary-container hover:bg-surface-container-highest dark:hover:bg-on-tertiary-fixed-variant rounded-lg px-4 py-3 transition-colors hover:bg-surface-container-high dark:hover:bg-on-tertiary-fixed-variant active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined">local_hospital</span>
+<span class="font-body-md text-body-md">Hospitals &amp; Doctors</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-on-tertiary-container hover:bg-surface-container-highest dark:hover:bg-on-tertiary-fixed-variant rounded-lg px-4 py-3 transition-colors hover:bg-surface-container-high dark:hover:bg-on-tertiary-fixed-variant active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-body-md text-body-md">Medicine Inventory</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-on-tertiary-container hover:bg-surface-container-highest dark:hover:bg-on-tertiary-fixed-variant rounded-lg px-4 py-3 transition-colors hover:bg-surface-container-high dark:hover:bg-on-tertiary-fixed-variant active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined">hub</span>
+<span class="font-body-md text-body-md">Routes &amp; Network</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-on-tertiary-container hover:bg-surface-container-highest dark:hover:bg-on-tertiary-fixed-variant rounded-lg px-4 py-3 transition-colors hover:bg-surface-container-high dark:hover:bg-on-tertiary-fixed-variant active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-body-md text-body-md">Analytics</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-on-tertiary-container hover:bg-surface-container-highest dark:hover:bg-on-tertiary-fixed-variant rounded-lg px-4 py-3 transition-colors hover:bg-surface-container-high dark:hover:bg-on-tertiary-fixed-variant active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="font-body-md text-body-md">Decision Logs</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant dark:text-on-tertiary-container hover:bg-surface-container-highest dark:hover:bg-on-tertiary-fixed-variant rounded-lg px-4 py-3 transition-colors hover:bg-surface-container-high dark:hover:bg-on-tertiary-fixed-variant active:scale-[0.98] transition-all duration-200" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-body-md">Settings</span>
+</a>
+</div>
+<div class="mt-auto pt-4">
+<button class="w-full bg-secondary text-on-secondary rounded-full py-3 px-4 flex items-center justify-center gap-2 font-label-md text-label-md uppercase tracking-wider hover:bg-on-secondary-container transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined">add</span>
+                New Dispatch
+            </button>
+</div>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="flex-1 ml-72 flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface-container-lowest docked full-width top-0 sticky z-40 border-b border-outline-variant dark:border-outline flat no shadows flex justify-between items-center h-16 px-md w-full">
+<div class="flex items-center gap-4">
+<span class="font-headline-sm text-headline-sm font-black text-on-surface dark:text-on-surface-variant">LifeLink Operations</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary hover:bg-surface-container-low dark:hover:bg-surface-dim transition-colors cursor-pointer active:opacity-80">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary hover:bg-surface-container-low dark:hover:bg-surface-dim transition-colors cursor-pointer active:opacity-80">
+<span class="material-symbols-outlined">warning</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary hover:bg-surface-container-low dark:hover:bg-surface-dim transition-colors cursor-pointer active:opacity-80">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<!-- Canvas -->
+<main class="flex-1 p-lg bg-background">
+<div class="max-w-container-max mx-auto space-y-md">
+<!-- Filters & Header -->
+<div class="flex justify-between items-center bg-surface p-4 rounded-xl border border-outline-variant/30">
+<div class="flex gap-2">
+<button class="px-4 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md border border-secondary/20">All</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors">Available</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors">Busy</button>
+<button class="px-4 py-2 rounded-full bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors text-error flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">warning</span> Critical</button>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="pl-10 pr-4 py-2 rounded-lg border border-outline-variant bg-surface text-body-md focus:ring-1 outline-none w-64 focus:border-primary focus:ring-primary" placeholder="Search Unit ID..." type="text">
+</div>
+</div>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+<!-- Card 1: Critical En Route -->
+<div class="bg-surface rounded-xl border-2 border-error p-4 flex flex-col gap-4 shadow-sm relative overflow-hidden hover:border-primary">
+<div class="absolute top-0 left-0 w-full h-1 bg-error pulse-critical"></div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">AMB-07</h3>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-md text-[10px] uppercase tracking-wider mt-1">
+<span class="material-symbols-outlined text-[12px]">emergency</span>
+                                    En Route (Critical)
+                                </span>
+</div>
+<div class="text-right">
+<div class="font-mono-md text-mono-md text-on-surface-variant">ETA: 4m</div>
+<div class="font-label-md text-[10px] text-error font-bold">1.2km away</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 space-y-2 border border-outline-variant/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">person</span>
+<span class="font-body-sm text-body-sm font-medium">Jane Doe - Cardiac Arrest</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">location_on</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">42 Pine St, Ruralville</span>
+</div>
+</div>
+<div class="flex justify-between items-center mt-auto pt-2 border-t border-outline-variant/20">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px]">battery_charging_full</span>
+                                82%
+                            </div>
+<button class="text-secondary font-label-md text-label-md hover:underline">View Map</button>
+</div>
+</div>
+<!-- Card 2: Available -->
+<div class="bg-surface rounded-xl border border-outline-variant/50 p-4 flex flex-col gap-4 hover:border-secondary/50 transition-colors hover:border-primary">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">AMB-01</h3>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container/50 text-secondary-fixed-dim font-label-md text-[10px] uppercase tracking-wider mt-1">
+<span class="material-symbols-outlined text-[12px]">check_circle</span>
+                                    Available
+                                </span>
+</div>
+<div class="text-right">
+<div class="font-mono-md text-mono-md text-on-surface-variant">Station 1</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 space-y-2 border border-outline-variant/20 opacity-70">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">person</span>
+<span class="font-body-sm text-body-sm italic">Unassigned</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">local_parking</span>
+<span class="font-body-sm text-body-sm truncate">Central Depot</span>
+</div>
+</div>
+<div class="flex justify-between items-center mt-auto pt-2 border-t border-outline-variant/20">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px]">local_gas_station</span>
+                                95%
+                            </div>
+<button class="text-on-surface-variant font-label-md text-label-md hover:underline mr-4">Details</button><button class="text-secondary font-label-md text-label-md hover:underline">Dispatch</button>
+</div>
+</div>
+<!-- Card 3: At Hospital -->
+<div class="bg-surface rounded-xl border border-outline-variant/50 p-4 flex flex-col gap-4 hover:border-secondary/50 transition-colors hover:border-primary">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">AMB-12</h3>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider mt-1">
+<span class="material-symbols-outlined text-[12px]">local_hospital</span>
+                                    At Hospital
+                                </span>
+</div>
+<div class="text-right">
+<div class="font-mono-md text-mono-md text-on-surface-variant">T-Minus 15m</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 space-y-2 border border-outline-variant/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">person</span>
+<span class="font-body-sm text-body-sm font-medium">John Smith - Trauma</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">location_on</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Mercy General</span>
+</div>
+</div>
+<div class="flex justify-between items-center mt-auto pt-2 border-t border-outline-variant/20">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px]">battery_charging_full</span>
+                                45%
+                            </div>
+<button class="text-secondary font-label-md text-label-md hover:underline">Details</button>
+</div>
+</div>
+<!-- Card 4: Maintenance -->
+<div class="bg-surface rounded-xl border border-outline-variant/50 p-4 flex flex-col gap-4 opacity-75 grayscale-[20%] hover:border-primary">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">AMB-04</h3>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-outline-variant/30 text-on-surface-variant font-label-md text-[10px] uppercase tracking-wider mt-1">
+<span class="material-symbols-outlined text-[12px]">build</span>
+                                    Maintenance
+                                </span>
+</div>
+<div class="text-right">
+<div class="font-mono-md text-mono-md text-on-surface-variant">Est. 2 days</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 space-y-2 border border-outline-variant/20">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">info</span>
+<span class="font-body-sm text-body-sm">Engine Diagnostics</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span class="font-body-sm text-body-sm truncate">Fleet Garage B</span>
+</div>
+</div>
+<div class="flex justify-between items-center mt-auto pt-2 border-t border-outline-variant/20">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-md">
+<span class="material-symbols-outlined text-[16px]">local_gas_station</span>
+                                --%
+                            </div>
+<button class="text-outline font-label-md text-label-md cursor-not-allowed">Offline</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+
+</body></html>
